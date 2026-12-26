@@ -8,7 +8,7 @@ RUN \
 RUN \
   --mount=type=bind,from=ghcr.io/astral-sh/uv:0.6.8,source=/uv,target=/uv \
   --mount=type=cache,target=/root/.cache/uv \
-  /uv pip install --link-mode=copy --prefix="/usr/local" --no-deps -r /tmp/requirements.txt 
+  /uv pip install --link-mode=copy --prefix="/usr/local" -r /tmp/requirements.txt 
 RUN \
   rm /tmp/requirements.txt \
   && apt-get purge -y --auto-remove git \
