@@ -11,22 +11,10 @@
         "^Dockerfile$"
       ],
       "matchStrings": [
-        "upstream_version: \"v(?<currentValue>.*?)\"\\n",
+        "upstream_version: \"(?<currentValue>.*?)\"\\n",
         "ARG UPSTREAM_VERSION=(?<currentValue>.*?)\\n"
       ],
       "depNameTemplate": "element-hq/synapse",
-      "datasourceTemplate": "github-releases"
-    },
-    {
-      "customType": "regex",
-      "fileMatch": [
-        "^.github/workflows/build.yml$",
-        "^Dockerfile$"
-      ],
-      "matchStrings": [
-        "https://github.com/matrix-org/synapse-s3-storage-provider/archive/refs/tags/(?<currentValue>.*?).zip"
-      ],
-      "depNameTemplate": "matrix-org/synapse-s3-storage-provider",
       "datasourceTemplate": "github-releases"
     }
   ],
@@ -34,7 +22,6 @@
     {
       "matchUpdateTypes": [
         "minor",
-        "major",
         "patch",
         "pin",
         "digest"
