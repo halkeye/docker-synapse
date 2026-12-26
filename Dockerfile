@@ -1,4 +1,4 @@
-ARG UPSTREAM_VERSION=v1.152.1
+ARG UPSTREAM_VERSION=v1.167.1
 FROM ghcr.io/element-hq/synapse:${UPSTREAM_VERSION}
 COPY requirements.txt /tmp/requirements.txt
 RUN apt-get update \
